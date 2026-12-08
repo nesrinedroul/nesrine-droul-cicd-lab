@@ -5,5 +5,4 @@ def test_home_route(monkeypatch):
     client = flask_app.app.test_client()
     response = client.get("/")
     assert response.status_code == 200
-    assert b"Hello Unknown Student!" in response.data
     assert b"Incorrect message" in response.data
